@@ -29,9 +29,9 @@
     
     
     <entry>
-      <title>Notes</title>
-      <link href="//notes/index.html"/>
-      <url>//notes/index.html</url>
+      <title>Talks</title>
+      <link href="//talks/index.html"/>
+      <url>//talks/index.html</url>
       
         <content type="html"><![CDATA[]]></content>
       
@@ -51,9 +51,9 @@
     
     
     <entry>
-      <title>Projects</title>
-      <link href="//projects/index.html"/>
-      <url>//projects/index.html</url>
+      <title>Notes</title>
+      <link href="//notes/index.html"/>
+      <url>//notes/index.html</url>
       
         <content type="html"><![CDATA[]]></content>
       
@@ -62,9 +62,9 @@
     
     
     <entry>
-      <title>Talks</title>
-      <link href="//talks/index.html"/>
-      <url>//talks/index.html</url>
+      <title>Projects</title>
+      <link href="//projects/index.html"/>
+      <url>//projects/index.html</url>
       
         <content type="html"><![CDATA[]]></content>
       
